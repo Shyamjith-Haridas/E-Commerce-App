@@ -38,6 +38,7 @@ flutter:
 
   assets:
     - assets/images/on_boarding_images/
+    - assets/images/welcome_images/
     - assets/logo/
     - assets/icons/
 

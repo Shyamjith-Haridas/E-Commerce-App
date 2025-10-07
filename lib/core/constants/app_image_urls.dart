@@ -16,7 +16,8 @@ class AppImageUrls {
   // -- Welcome Screen Image [Used in Login & SignUp]
   static const String tWelcomeScreenImage =
       "assets/images/welcome_images/welcome-screen-image.png";
-  static const String tLogoImage = "assets/images/profile/logo.png";
+  static const String authScreenImage =
+      "assets/images/welcome_images/welcome-screen-image-2.png";
 
   // -- SOCIAL Images
   static const String tFacebookLogo = "assets/logo/facebook-logo.png";
