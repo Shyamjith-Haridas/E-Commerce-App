@@ -22,7 +22,6 @@ class AppTexts {
   static const String tFullName = "Full Name";
   static const String tGetStarted = "Get Started";
   static const String tForgetPassword = "Forget Password?";
-  static const String homeAppbarSubTitle = "Coding With T";
   static const String tSignInWithGoogle = "Sign-In with Google";
 
   // -- Validation --
@@ -53,9 +52,6 @@ class AppTexts {
       "Enjoy quick, reliable performance with your data safely protected.";
   static const String tOnBoardingSubTitle3 =
       "Get real-time updates and notifications to never miss what matters.";
-  static const String tOnBoardingCounter1 = "1/3";
-  static const String tOnBoardingCounter2 = "2/3";
-  static const String tOnBoardingCounter3 = "3/3";
 
   // -- Welcome Screen Text
   static const String tWelcomeTitle = "Build Awesome Apps";

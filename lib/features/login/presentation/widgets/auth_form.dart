@@ -1,5 +1,6 @@
 import 'package:ecom/core/constants/app_sizes.dart';
 import 'package:ecom/core/constants/app_texts.dart';
+import 'package:ecom/features/signup/presentation/pages/signup_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:iconsax/iconsax.dart';
@@ -66,8 +67,13 @@ class AuthFormWidget extends StatelessWidget {
             SizedBox(
               width: double.maxFinite,
               child: OutlinedButton(
-                onPressed: () {},
-                child: Text(AppTexts.tLogin),
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => SignupScreen()),
+                  );
+                },
+                child: Text(AppTexts.tSignup),
               ),
             ),
           ],
