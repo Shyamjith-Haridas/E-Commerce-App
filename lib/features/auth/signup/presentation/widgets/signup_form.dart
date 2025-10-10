@@ -2,6 +2,7 @@ import 'package:ecom/core/common/common_divider.dart' show AuthDivider;
 import 'package:ecom/core/common/social_buttons.dart';
 import 'package:ecom/core/constants/app_sizes.dart';
 import 'package:ecom/core/constants/app_texts.dart';
+import 'package:ecom/features/auth/verify_email/presentation/pages/verify_email_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:iconsax/iconsax.dart';
@@ -57,7 +58,12 @@ class SignupFormWidget extends StatelessWidget {
           SizedBox(
             width: double.maxFinite,
             child: ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => VerifyEmailScreen()),
+                );
+              },
               child: Text(AppTexts.tSignup),
             ),
           ),

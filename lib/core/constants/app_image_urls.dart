@@ -14,8 +14,6 @@ class AppImageUrls {
       "assets/images/on_boarding_images/on-boarding-image-3.png";
 
   // -- Welcome Screen Image [Used in Login & SignUp]
-  static const String tWelcomeScreenImage =
-      "assets/images/welcome_images/welcome-screen-image.png";
   static const String authScreenImage =
       "assets/images/welcome_images/welcome-screen-image-2.png";
 
@@ -51,6 +49,8 @@ class AppImageUrls {
       "assets/images/animations/sammy-line-man-receives-a-mail.png";
   static String successfullyRegisterAnimation =
       "assets/images/animations/72462-check-register.json";
+  static const String emailVerificationAnimation =
+      "assets/images/animations/Email.json";
 
   // -- Category Icons
   static const String sportIcon =

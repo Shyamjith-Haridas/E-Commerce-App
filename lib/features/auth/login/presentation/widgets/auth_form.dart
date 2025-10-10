@@ -1,6 +1,11 @@
+import 'package:ecom/app_navigation.dart';
+import 'package:ecom/core/common/common_elevated_button.dart';
+import 'package:ecom/core/common/common_padding.dart';
+import 'package:ecom/core/constants/app_colors.dart';
 import 'package:ecom/core/constants/app_sizes.dart';
 import 'package:ecom/core/constants/app_texts.dart';
-import 'package:ecom/features/signup/presentation/pages/signup_screen.dart';
+import 'package:ecom/core/di/locator.dart';
+import 'package:ecom/features/auth/signup/presentation/pages/signup_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:iconsax/iconsax.dart';
@@ -46,7 +51,9 @@ class AuthFormWidget extends StatelessWidget {
                 ),
 
                 TextButton(
-                  onPressed: () {},
+                  onPressed: () async {
+                    await resetPasswordWidget(context);
+                  },
                   child: Text(AppTexts.tForgetPassword),
                 ),
               ],
@@ -57,7 +64,16 @@ class AuthFormWidget extends StatelessWidget {
             SizedBox(
               width: double.maxFinite,
               child: ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => AppNavigation(
+                        navController: getIt<AppnavController>(),
+                      ),
+                    ),
+                  );
+                },
                 child: Text(AppTexts.tLogin),
               ),
             ),
@@ -79,6 +95,50 @@ class AuthFormWidget extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+
+  Future<dynamic> resetPasswordWidget(BuildContext context) {
+    return showModalBottomSheet(
+      context: context,
+      builder: (context) {
+        return CommonPadding(
+          child: SafeArea(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  AppTexts.tForgetPassword,
+                  style: Theme.of(context).textTheme.headlineMedium,
+                ),
+                SizedBox(height: AppSizes.spaceBtwSections),
+                Text(
+                  AppTexts.tResendEmailLink,
+                  style: Theme.of(context).textTheme.bodyMedium,
+                ),
+                SizedBox(height: AppSizes.spaceBtwInputFields),
+
+                TextFormField(
+                  decoration: const InputDecoration(
+                    prefixIcon: Icon(Iconsax.direct_right),
+                    labelText: AppTexts.email,
+                  ),
+                ),
+                SizedBox(height: AppSizes.defaultSpace),
+
+                CommonElevatedButton(
+                  text: AppTexts.submit,
+                  onTap: () {
+                    //TODO: verification email function
+                  },
+                ),
+              ],
+            ),
+          ),
+        );
+      },
+      backgroundColor: AppColors.white,
     );
   }
 }

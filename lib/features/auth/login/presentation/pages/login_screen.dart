@@ -3,8 +3,8 @@ import 'package:ecom/core/common/common_padding.dart';
 import 'package:ecom/core/common/social_buttons.dart';
 import 'package:ecom/core/constants/app_sizes.dart';
 import 'package:ecom/core/utils/helpers/helper_functions.dart';
-import 'package:ecom/features/login/presentation/widgets/auth_form.dart';
-import 'package:ecom/features/login/presentation/widgets/auth_header.dart';
+import 'package:ecom/features/auth/login/presentation/widgets/auth_form.dart';
+import 'package:ecom/features/auth/login/presentation/widgets/auth_header.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

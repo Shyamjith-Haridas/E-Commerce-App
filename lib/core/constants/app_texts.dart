@@ -144,7 +144,7 @@ class AppTexts {
   static const String tBackToLogin = "Back to login";
 
   // -- Dashboard Screen - Text
-  static const String tDashboardTitle = "Hey, Coding with T";
+  static const String tDashboardTitle = "Dashborad title";
   static const String tDashboardHeading = "Explore Courses";
   static const String tDashboardSearch = "Search...";
   static const String tDashboardBannerTitle2 = "JAVA";

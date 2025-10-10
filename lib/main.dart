@@ -1,9 +1,11 @@
+import 'package:ecom/core/di/locator.dart';
 import 'package:ecom/core/theme/app_theme.dart';
 import 'package:ecom/features/onboard/presentation/pages/onboarding_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 void main() {
+  setupLocator();
   runApp(const MyApp());
 }
 

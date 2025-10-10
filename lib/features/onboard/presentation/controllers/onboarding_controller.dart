@@ -1,4 +1,4 @@
-import 'package:ecom/features/login/presentation/pages/login_screen.dart';
+import 'package:ecom/features/auth/login/presentation/pages/login_screen.dart';
 import 'package:flutter/material.dart';
 
 class OnboardingController extends ChangeNotifier {
